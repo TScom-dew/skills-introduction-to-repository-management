@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @TScom-dew
+/src/backend/database.py      @TScom-dew
+/src/backend/routers/auth.py  @TScom-dew
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @TScom-dew
